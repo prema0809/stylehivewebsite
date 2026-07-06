@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style Hive</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Hero Background */
+    .hero {
+      background: url("https://static.vecteezy.com/system/resources/thumbnails/054/642/318/small/elegant-model-in-flowing-black-dress-poses-against-dark-backdrop-photo.jpeg") no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      position: relative;
+    }
+
+    /* Dark overlay */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.381);
+    }
+
+    .navbar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: transparent !important;
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color:yellow!important;
+      font-weight: 500;
+      font-family: serif;
+      animation: shimmer 2.5s linear infinite;
+    }
+
+    /* Hero Content */
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color:yellow;
+      text-align: center;
+    }
+
+    .hero-content h1 {
+      font-size: 4rem;
+      font-weight: bold;
+      font-family:'fantacy,,timesnewromen'
+      animation: shimmer 2.5s linear infinite;;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+    }
+    .slider {
+        position: relative;
+        max-width: 90%;
+        height: 420px;
+        margin: 40px auto;
+        border-radius: 25px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+    }
+
+    .slides {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+        background-color: rgba(0, 0, 0, 0.426);
+    }
+    .slides.active {
+        opacity: 1;
+    }
+
+    .slides img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        background-color: rgba(0, 0, 0, 0.434);
+    }
+
+    .slide-text {
+        position: absolute;
+        bottom: 15%;
+        left: 8%;
+        background: rgba(18, 18, 2, 0.288);
+        padding: 20px 30px;
+        border-radius: 15px;
+        animation: shimmer 2.5s linear infinite;
+    }
+
+    .slide-text h2 {
+        font-family:fantasy;
+        font-size: 30px;
+        color: #f4f406;
+        animation: shimmer 2.5s linear infinite;
+        animation: shimmer 2.5s linear infinite;
+    }
+
+    .slide-text p {
+        margin-top: 8px;
+        color: #f4f406;
+        animation: shimmer 2.5s linear infinite;
+    }
+    .dots {
+        position: absolute;
+        bottom: 20px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .dot {
+        height: 12px;
+        width: 12px;
+        margin: 0 6px;
+        background: #bbb;
+        border-radius: 50%;
+        display: inline-block;
+        cursor: pointer;
+    }
+
+    .dot.active {
+        background: #ffd700;
+    }
+
+
+  </style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+<div class="hero">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Style Hive</a>
+
+      <button class="navbar-toggler bg-light" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+              data-bs-toggle="dropdown">
+              Women
+            </a>
+
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Dresses</a></li>
+              <li><a class="dropdown-item" href="#">Tops</a></li>
+              <li><a class="dropdown-item" href="#">Footwear</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Men</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Accessories</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+        </ul>
+
+        <form class="d-flex ms-3">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-outline-light">Search</button>
+        </form>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Text -->
+  <div class="hero-content">
+    <h1>Style Hive</h1>
+    <p>Discover the Latest Fashion Trends</p>
+    <a href="#" class="btn btn-warning btn-lg mt-3">Shop Now</a>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <div class="slides active">
+      <img src="https://4kwallpapers.com/images/wallpapers/beautiful-girl-woman-monochrome-dark-background-portrait-1080x1920-2965.jpeg">
+       <div class="slide-text">
+          <h2 class="shimmer">Elegant Collections</h2>
+          <p>Luxury styles for modern fashion</p>
+      </div>
+  </div>
+
+  <div class="slides">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/050/752/645/small/perfume-glass-packaging-mockup-on-dark-background-with-haze-effect-photo.jpg">
+      <div class="slide-text">
+          <h2 class="shimmer">Season Trends</h2>
+          <p>Fresh arrivals every week</p>
+      </div>
+  </div>
+
+  <div class="slides">
+      <img src="https://images.pexels.com/photos/17433078/pexels-photo-17433078/free-photo-of-woman-posing-on-black-background.jpeg">
+      <div class="slide-text">
+          <h2 class="shimmer">Street Fashion</h2>
+          <p>Bold looks for bold personalities</p>
+      </div>
+  </div>
+
+  <div class="slides">
+      <img src="https://png.pngtree.com/background/20230527/original/pngtree-skin-care-products-and-lotions-on-black-background-mockup-picture-image_2767964.jpg">
+      <div class="slide-text">
+          <h2 class="shimmer">Party Wear</h2>
+          <p>Shine bright at every celebration</p>
+      </div>
+  </div>
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+</div>
+<script>
+  let index = 0;
+  const slides = document.querySelectorAll(".slides");
+  const dots = document.querySelectorAll(".dot");
+
+  function showSlide(n) {
+      slides.forEach(slide => slide.classList.remove("active"));
+      dots.forEach(dot => dot.classList.remove("active"));
+      slides[n].classList.add("active");
+      dots[n].classList.add("active");
+  }
+
+  setInterval(() => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+  }, 4000);
+</script>
+
+  </div>
+</div>
+</div>
+  </div>
+</div>
+</div>
+
+</body>
+</html>
